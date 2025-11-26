@@ -469,19 +469,7 @@ Software Developer & AI Specialist
 
 ---
 
-## 🎓 Learn More
 
-### Flutter Resources
-- [Flutter Documentation](https://docs.flutter.dev/)
-- [Flutter Cookbook](https://docs.flutter.dev/cookbook)
-- [Dart Language Tour](https://dart.dev/guides/language/language-tour)
-
-### Supabase Resources
-- [Supabase Documentation](https://supabase.com/docs)
-- [Supabase Flutter Guide](https://supabase.com/docs/guides/getting-started/tutorials/with-flutter)
-- [Row Level Security](https://supabase.com/docs/guides/auth/row-level-security)
-
----
 
 <div align="center">
 
