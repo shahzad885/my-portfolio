@@ -1,4 +1,4 @@
-<!-- # 🚀 Shahzad Ahmad - Portfolio Project
+# 🚀 Shahzad Ahmad - Portfolio Project
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.5.1-02569B?logo=flutter)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3.5.1-0175C2?logo=dart)](https://dart.dev)
@@ -489,7 +489,6 @@ Software Developer & AI Specialist
 
 ---
 
-<<<<<<< HEAD
 ## 🎓 Learn More
 
 ### Flutter Resources
@@ -503,9 +502,7 @@ Software Developer & AI Specialist
 - [Row Level Security](https://supabase.com/docs/guides/auth/row-level-security)
 
 ---
-=======
 
->>>>>>> 3d9c91afe3d9430aa72ea9f57d27bb13c0feacf4
 
 <div align="center">
 
@@ -513,4 +510,4 @@ Software Developer & AI Specialist
 
 Made with ❤️ by [Shahzad Ahmad](https://github.com/shahzad885)
 
-</div> -->
+</div>
