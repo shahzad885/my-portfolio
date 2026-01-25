@@ -98,8 +98,6 @@ class _EditProjectScreenState extends State<EditProjectScreen> {
 
   Future<String> uploadImage(File file) async {
     final fileName = "project_${DateTime.now().millisecondsSinceEpoch}.jpg";
-    final user = supabase.auth.currentUser;
-    if (user == null) throw Exception('User must be authenticated');
     
     final storagePath = 'public/$fileName';
     final bucket = supabase.storage.from('my-projects');
@@ -125,14 +123,6 @@ class _EditProjectScreenState extends State<EditProjectScreen> {
         selectedCategory.isEmpty) {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(content: Text("Please complete all fields & choose stack")),
-      );
-      return;
-    }
-
-    final user = supabase.auth.currentUser;
-    if (user == null) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Please sign in before updating.')),
       );
       return;
     }
