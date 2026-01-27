@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:shahzad_portfolio/UI_Components/ui_component_list_screen.dart';
 import 'package:shahzad_portfolio/projects_screen.dart';
 import 'package:shahzad_portfolio/blog_list_screen.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -138,6 +139,19 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                   _buildSectionCard(
                     context,
+                    icon: Icons.widgets_rounded,
+                    title: 'UI Components',
+                    description: 'Manage component library',
+                    color: Colors.purple,
+                    onTap: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (context) => const UIComponentListScreen()),
+                      );
+                    },
+                  ),
+                  _buildSectionCard(
+                    context,
                     icon: Icons.person_outline,
                     title: 'About',
                     description: 'Update bio & personal info',
@@ -189,7 +203,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     icon: Icons.contact_mail_outlined,
                     title: 'Contact',
                     description: 'Update contact details',
-                    color: Colors.purple,
+                    color: Colors.pink,
                     onTap: () {
                       ScaffoldMessenger.of(context).showSnackBar(
                         const SnackBar(content: Text('Coming soon!')),

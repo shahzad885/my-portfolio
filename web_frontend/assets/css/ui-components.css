@@ -1,0 +1,335 @@
+/*-----------------------------------*\
+  #UI COMPONENTS STYLES
+\*-----------------------------------*/
+
+/**
+ * Styles for UI Components section
+ * Follows the same design system as Portfolio and Blog sections
+ */
+
+.components { margin-bottom: 10px; }
+
+.component-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  margin-bottom: 10px;
+}
+
+.component-item { display: none; }
+
+.component-item.active {
+  display: block;
+  animation: scaleUp 0.25s ease forwards;
+}
+
+@keyframes scaleUp {
+  0% { transform: scale(0.5); }
+  100% { transform: scale(1); }
+}
+
+.component-card {
+  position: relative;
+  background: var(--border-gradient-onyx);
+  border-radius: 16px;
+  box-shadow: var(--shadow-4);
+  overflow: hidden;
+  z-index: 1;
+  transition: var(--transition-1);
+}
+
+.component-card::before {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border-radius: inherit;
+  background: var(--eerie-black-1);
+  z-index: -1;
+}
+
+.component-card:hover {
+  box-shadow: var(--shadow-5);
+  transform: translateY(-5px);
+}
+
+.component-banner {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  background: var(--smoky-black);
+}
+
+.component-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: var(--transition-1);
+}
+
+.component-card:hover .component-banner img {
+  transform: scale(1.1);
+}
+
+.component-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--jet);
+}
+
+.component-placeholder ion-icon {
+  font-size: 64px;
+  color: var(--light-gray-70);
+  opacity: 0.5;
+}
+
+.component-content {
+  padding: 20px;
+}
+
+.component-title {
+  color: var(--white-2);
+  font-size: var(--fs-4);
+  font-weight: var(--fw-500);
+  line-height: 1.3;
+  margin-bottom: 10px;
+  transition: var(--transition-1);
+}
+
+.component-card:hover .component-title {
+  color: var(--orange-yellow-crayola);
+}
+
+.component-description {
+  color: var(--light-gray);
+  font-size: var(--fs-6);
+  font-weight: var(--fw-300);
+  line-height: 1.6;
+  margin-bottom: 15px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.component-tech-stacks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.tech-tag {
+  background: var(--bg-gradient-onyx);
+  color: var(--orange-yellow-crayola);
+  font-size: var(--fs-8);
+  font-weight: var(--fw-400);
+  padding: 4px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--jet);
+  transition: var(--transition-1);
+}
+
+.tech-tag:hover {
+  background: var(--orange-yellow-crayola);
+  color: var(--eerie-black-1);
+  border-color: var(--orange-yellow-crayola);
+}
+
+.component-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.component-action-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: var(--fs-7);
+  font-weight: var(--fw-500);
+  transition: var(--transition-1);
+  border: 1px solid var(--jet);
+}
+
+.component-action-btn ion-icon {
+  font-size: 18px;
+}
+
+.demo-btn {
+  background: var(--border-gradient-onyx);
+  color: var(--vegas-gold);
+}
+
+.demo-btn:hover {
+  background: var(--bg-gradient-yellow-1);
+  border-color: var(--orange-yellow-crayola);
+  transform: translateY(-2px);
+}
+
+.code-btn {
+  background: var(--border-gradient-onyx);
+  color: var(--light-gray);
+}
+
+.code-btn:hover {
+  background: var(--onyx);
+  color: var(--white-2);
+  border-color: var(--light-gray);
+  transform: translateY(-2px);
+}
+
+/* Filter styles for components */
+.component-filter-list {
+  display: none;
+}
+
+.component-filter-select-box {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.component-filter-select {
+  background: var(--eerie-black-2);
+  color: var(--light-gray);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--jet);
+  border-radius: 14px;
+  font-size: var(--fs-6);
+  font-weight: var(--fw-300);
+}
+
+.component-filter-select.active .select-icon {
+  transform: rotate(0.5turn);
+}
+
+.component-select-list {
+  background: var(--eerie-black-2);
+  position: absolute;
+  top: calc(100% + 6px);
+  width: 100%;
+  padding: 6px;
+  border: 1px solid var(--jet);
+  border-radius: 14px;
+  z-index: 2;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: 0.15s ease-in-out;
+}
+
+.component-filter-select.active + .component-select-list {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: all;
+}
+
+.component-select-item button {
+  background: var(--eerie-black-2);
+  color: var(--light-gray);
+  font-size: var(--fs-6);
+  font-weight: var(--fw-300);
+  text-transform: capitalize;
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+.component-select-item button:hover {
+  background: hsl(240, 2%, 20%);
+}
+
+/*-----------------------------------*\
+  #RESPONSIVE - UI COMPONENTS
+\*-----------------------------------*/
+
+/**
+ * responsive larger than 450px screen
+ */
+
+@media (min-width: 450px) {
+  .component-banner { height: auto; }
+}
+
+/**
+ * responsive larger than 580px screen
+ */
+
+@media (min-width: 580px) {
+  .component-content { padding: 25px; }
+  
+  .component-banner { border-radius: 16px; }
+}
+
+/**
+ * responsive larger than 768px screen
+ */
+
+@media (min-width: 768px) {
+  
+  .component-filter-select-box { display: none; }
+
+  .component-filter-list {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 25px;
+    padding-left: 5px;
+    margin-bottom: 30px;
+  }
+
+  .component-filter-item button {
+    color: var(--light-gray);
+    font-size: var(--fs-5);
+    transition: var(--transition-1);
+  }
+
+  .component-filter-item button:hover {
+    color: var(--light-gray-70);
+  }
+
+  .component-filter-item button.active {
+    color: var(--orange-yellow-crayola);
+  }
+
+  /* Component grid for larger screens */
+  .component-list {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+/**
+ * responsive larger than 1024px screen
+ */
+
+@media (min-width: 1024px) {
+  .component-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .component-banner {
+    height: 200px;
+  }
+}
+
+/**
+ * responsive larger than 1250px screen
+ */
+
+@media (min-width: 1250px) {
+  .component-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
